@@ -1,7 +1,7 @@
 class Solution {
 public:
     bool canPartition(vector<int>& nums,map<pair<int,int>,int>& dp,int sum,int i=0) {
-        if(i==nums.size() && sum==0)
+        if(sum==0)
         {
             return true;
         } 
