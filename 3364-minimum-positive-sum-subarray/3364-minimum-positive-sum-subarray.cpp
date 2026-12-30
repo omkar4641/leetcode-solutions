@@ -14,7 +14,7 @@ public:
         {
             sum+=nums[j];
 
-            while(j-i+1>k)
+            if(j-i+1>k)
             {
                 sum-=nums[i];
                 i++;
