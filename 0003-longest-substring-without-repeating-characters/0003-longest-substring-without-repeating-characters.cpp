@@ -1,24 +1,24 @@
 class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
-        set<char> st;
-
         int i=0;
         int j=0;
         int length=0;
+        string temp="";
 
         while(j<s.size())
         {
-            while(st.count(s[j]))
+            if(temp.find(s[j])!=string::npos)
             {
-                st.erase(s[i]);
+                temp.erase(0,1);
                 i++;
             }
-
-            st.insert(s[j]);
-
-            length=max(length,j-i+1);
-            j++;
+            else
+            {
+                temp+=s[j];
+                length=max(length,(int)temp.size());
+                j++;
+            }
         }
 
         return length;
