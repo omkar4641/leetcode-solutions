@@ -1,7 +1,7 @@
 class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
-        set<int> st;
+        set<char> st;
 
         int i=0;
         int j=0;
